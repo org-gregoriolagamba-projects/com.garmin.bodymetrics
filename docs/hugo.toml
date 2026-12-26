@@ -7,14 +7,14 @@ defaultContentLanguageInSubdir = false
 
 [languages]
   [languages.en]
-    languageName = "English"
+    label        = "English"
     weight       = 1
     [languages.en.params]
       description   = "Official documentation for BodyMetrics — a Garmin Connect IQ widget for body metrics tracking on your Garmin watch."
       quickStartURL = "/v1.1.1/articles/getting-started/"
       heroTitle     = "BodyMetrics <span>Documentation</span>"
   [languages.it]
-    languageName = "Italiano"
+    label        = "Italiano"
     weight       = 2
     [languages.it.params]
       description   = "Documentazione ufficiale di BodyMetrics — il widget Garmin Connect IQ per il monitoraggio delle metriche corporee sul tuo orologio Garmin."
