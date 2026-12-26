@@ -2,6 +2,17 @@
 
 All notable changes to BodyMetrics will be documented in this file.
 
+## [1.1.1] - 2026-12-26
+
+### 🐛 Fixed
+
+- **Measurement date**: the "updated on" date no longer changes to today on every launch when weight comes from Garmin. It is now the date of the last manual save, even if the values are unchanged. Weight synced from Garmin never changes it.
+- Data saved with 1.1.0 keeps the date of its last manual save.
+
+### 🔧 Changed
+
+- Repository moved to the `org-gregoriolagamba-projects` organization; links updated.
+
 ## [1.1.0] - 2026-10-26
 
 ### 🎉 Added

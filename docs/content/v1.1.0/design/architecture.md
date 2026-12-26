@@ -118,7 +118,7 @@ No file may define local equivalents. Similarly, the rendering utilities in `Ren
 
 ## Validation Command
 
-The script `.vscode/build-all-devices.sh` compiles every device listed in `manifest.xml` (53 in v1.1.0). The command below builds a single device: replace `<device-id>` with an ID from [Supported Devices](../supported-devices/).
+The script `.vscode/build-all-devices.sh` compiles every device listed in `manifest.xml` (53 in v1.1.0). The command below builds a single device: replace `<device-id>` with an ID from [Supported Devices](../../articles/supported-devices/).
 
 ```bash
 monkeyc -f monkey.jungle -d <device-id> \
