@@ -2,12 +2,12 @@
 
 [![License](https://img.shields.io/badge/license-Commons%20Clause%20%2B%20MIT-orange.svg)](LICENSE)
 [![Monkey C](https://img.shields.io/badge/language-Monkey%20C-blue.svg)](https://developer.garmin.com/connect-iq/overview/)
-[![Version](https://img.shields.io/badge/version-1.1.0-brightgreen.svg)](#releases)
+[![Version](https://img.shields.io/badge/version-1.1.1-brightgreen.svg)](#releases)
 [![API Level](https://img.shields.io/badge/API%20Level-2.3.0+-brightgreen.svg)](#requirements)
 
 **BodyMetrics** is a native **Garmin Connect IQ widget** that brings comprehensive body composition tracking directly to your wrist. Monitor weight, body fat, muscle mass, hydration, bone mass, BMI, BMR, and muscular power — with historical trends, personalized targets, and color-coded health zones. **Now supports 53+ Garmin devices.**
 
-**v1.1.0** — Multi-device expansion (October 26, 2026)  
+**v1.1.1** — Measurement date fix (December 26, 2026)  
 **Status:** Production-ready | **License:** Commons Clause + MIT | **Languages:** 4 (EN/IT/FR/ES) | **Devices:** 53
 
 ---
@@ -247,7 +247,7 @@ Monkey C: Run (FR265 Simulator)
 
 To install directly on device or simulator:
 ```bash
-git clone https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics.git
+git clone https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics.git
 cd com.garmin.bodymetrics
 monkeyc -d FR265 -y developer_key.key -z manifest.xml -o bin/BodyMetrics.prg
 ```
@@ -271,12 +271,12 @@ Full documentation is available at:
 
 ### Key Articles
 
-- **[Getting Started](https://gregoriolagamba.github.io/bodymetrics/v1.1.0/articles/getting-started/)** — step-by-step setup guide
-- **[Features](https://gregoriolagamba.github.io/bodymetrics/v1.1.0/articles/features/)** — comprehensive feature reference
-- **[Navigation](https://gregoriolagamba.github.io/bodymetrics/v1.1.0/articles/navigation/)** — all keys, menus, and view paths
-- **[FAQ](https://gregoriolagamba.github.io/bodymetrics/v1.1.0/articles/faq/)** — common questions and troubleshooting
-- **[Architecture](https://gregoriolagamba.github.io/bodymetrics/v1.1.0/design/architecture/)** — internal design and data flow
-- **[Changelog](https://gregoriolagamba.github.io/bodymetrics/v1.1.0/articles/changelog/)** — version history and updates
+- **[Getting Started](https://gregoriolagamba.github.io/bodymetrics/v1.1.1/articles/getting-started/)** — step-by-step setup guide
+- **[Features](https://gregoriolagamba.github.io/bodymetrics/v1.1.1/articles/features/)** — comprehensive feature reference
+- **[Navigation](https://gregoriolagamba.github.io/bodymetrics/v1.1.1/articles/navigation/)** — all keys, menus, and view paths
+- **[FAQ](https://gregoriolagamba.github.io/bodymetrics/v1.1.1/articles/faq/)** — common questions and troubleshooting
+- **[Architecture](https://gregoriolagamba.github.io/bodymetrics/v1.1.1/design/architecture/)** — internal design and data flow
+- **[Changelog](https://gregoriolagamba.github.io/bodymetrics/v1.1.1/articles/changelog/)** — version history and updates
 
 ---
 
@@ -356,14 +356,17 @@ Contributions are welcome! Please follow these guidelines:
 ## 📞 Support & Feedback
 
 - **GitHub Issues** — Report bugs or request features
-- **Documentation** — Check the [FAQ](https://gregoriolagamba.github.io/bodymetrics/v1.1.0/articles/faq/) for common questions
+- **Documentation** — Check the [FAQ](https://gregoriolagamba.github.io/bodymetrics/v1.1.1/articles/faq/) for common questions
 - **Pull Requests** — Contribute improvements directly
 
 ---
 
 ## 🗓️ Roadmap
 
-### v1.1.0 (Current - October 26, 2026) ✅
+### v1.1.1 (Current - December 26, 2026) ✅
+- ✅ Fixed measurement date: it now shows the last manual update, not the current day
+
+### v1.1.0 (October 26, 2026) ✅
 **Multi-device expansion and enhanced build system**:
 - ✅ Expanded device support from 1 to 53 Garmin models
   - Forerunner: fr165/m, fr255m/sm, fr265/s, fr955/965/970, fr57042mm/47mm

@@ -11,26 +11,26 @@ defaultContentLanguageInSubdir = false
     weight       = 1
     [languages.en.params]
       description   = "Official documentation for BodyMetrics — a Garmin Connect IQ widget for body metrics tracking on your Garmin watch."
-      quickStartURL = "/v1.1.0/articles/getting-started/"
+      quickStartURL = "/v1.1.1/articles/getting-started/"
       heroTitle     = "BodyMetrics <span>Documentation</span>"
   [languages.it]
     languageName = "Italiano"
     weight       = 2
     [languages.it.params]
       description   = "Documentazione ufficiale di BodyMetrics — il widget Garmin Connect IQ per il monitoraggio delle metriche corporee sul tuo orologio Garmin."
-      quickStartURL = "/v1.1.0/articles/getting-started/"
+      quickStartURL = "/v1.1.1/articles/getting-started/"
       heroTitle     = "BodyMetrics <span>Documentazione</span>"
 
 [params]
   author         = "Gregorio La Gamba"
-  version        = "1.1.0"
-  currentVersion = "v1.1.0"
+  version        = "1.1.1"
+  currentVersion = "v1.1.1"
   tagline        = "A Garmin Connect IQ widget for body metrics tracking on your wrist"
   licenseName    = "Commons Clause + MIT"
-  license        = "https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics/blob/main/LICENSE"
+  license        = "https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics/blob/main/LICENSE"
   website        = "https://gregoriolagamba.github.io"
-  github         = "https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics"
-  editBaseURL    = "https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics/edit/main/docs/content"
+  github         = "https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics"
+  editBaseURL    = "https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics/edit/main/docs/content"
   showEditButton = false
   logoText       = "BodyMetrics"
   dateFormat     = "January 2, 2006"
@@ -42,6 +42,9 @@ defaultContentLanguageInSubdir = false
   [[params.versions]]
     label = "v1.1.0"
     url   = "/v1.1.0/"
+  [[params.versions]]
+    label = "v1.1.1"
+    url   = "/v1.1.1/"
 
 [markup]
   [markup.highlight]

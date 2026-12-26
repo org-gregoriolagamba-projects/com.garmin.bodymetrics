@@ -50,4 +50,4 @@ Eventuali aggiornamenti a questa informativa sulla privacy saranno riportati su 
 
 Per domande o dubbi riguardanti questa informativa sulla privacy, apri una segnalazione sul repository del progetto:
 
-[github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics](https://github.com/org-gregoriolagamba-labs/com.garmin.bodymetrics)
+[github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics](https://github.com/org-gregoriolagamba-projects/com.garmin.bodymetrics)

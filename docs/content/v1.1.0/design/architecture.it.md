@@ -118,7 +118,7 @@ Nessun file può definire equivalenti locali. Analogamente, le utility di render
 
 ## Comando di Validazione
 
-Lo script `.vscode/build-all-devices.sh` compila tutti i dispositivi presenti in `manifest.xml` (53 nella v1.1.0). Il comando sotto compila un solo dispositivo: sostituisci `<device-id>` con un ID da [Dispositivi Supportati](../supported-devices/).
+Lo script `.vscode/build-all-devices.sh` compila tutti i dispositivi presenti in `manifest.xml` (53 nella v1.1.0). Il comando sotto compila un solo dispositivo: sostituisci `<device-id>` con un ID da [Dispositivi Supportati](../../articles/supported-devices/).
 
 ```bash
 monkeyc -f monkey.jungle -d <device-id> \
